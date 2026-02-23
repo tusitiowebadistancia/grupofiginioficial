@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupo Figini</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-circle">GF</div>
+      <div class="brand-text">
+        <h1>Grupo Figini</h1>
+        <p>Capital • Proyectos • Futuro</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#jubilacion">Jubilación</a>
+      <a href="#proyectos">Proyectos</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="section hero">
+      <div class="hero-card">
+        <h2>Capital General</h2>
+        <p class="subtitle">
+          Contador del fondo general con crecimiento al <strong>15% anual</strong> y
+          <strong>reinversión mensual</strong>.
+        </p>
+
+        <div class="capital-display" aria-live="polite">
+          <span class="currency">$</span>
+          <span id="capitalGeneral">0</span>
+          <span class="ars">ARS</span>
+        </div>
+
+        <div class="hero-info">
+          <p>
+            <strong>¿Qué hacemos?</strong><br />
+            Usamos el capital como herramienta para financiar proyectos familiares.
+          </p>
+        </div>
+
+        <div class="small-note">
+          Guardado local en este navegador (no se reinicia al recargar).
+        </div>
+      </div>
+    </section>
+
+    <!-- JUBILACION -->
+    <section id="jubilacion" class="section">
+      <div class="section-header">
+        <h2>Jubilación</h2>
+        <p>
+          Capital inicial por persona: <strong>$5000 ARS</strong>. Se muestra el capital actual estimado y la proyección a los 60 años.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="retirement-table">
+          <thead>
+            <tr>
+              <th>Capital actual</th>
+              <th>Nombre completo</th>
+              <th>Edad</th>
+              <th>Días restantes (60 años)</th>
+              <th>Tasa</th>
+              <th>Resultado a los 60</th>
+            </tr>
+          </thead>
+          <tbody id="tablaJubilacion">
+            <!-- JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="section-header">
+        <h2>Proyectos</h2>
+        <p>Capital orientado al desarrollo de iniciativas familiares.</p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Tarjeta 1 -->
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80"
+            alt="Proyecto Inmobiliaria Figini"
+          />
+          <div class="project-body">
+            <h3>Inmobiliaria Figini</h3>
+            <p>
+              Proyecto orientado a la publicación y comercialización de propiedades,
+              con foco en una experiencia digital moderna, clara y escalable.
+            </p>
+          </div>
+        </article>
+
+        <!--
+          ==========================================================
+          PLANTILLA PARA AGREGAR OTRA TARJETA (copiar y pegar)
+          ==========================================================
+
+        <article class="project-card">
+          <img
+            src="URL_DE_TU_IMAGEN"
+            alt="Nombre del proyecto"
+          />
+          <div class="project-body">
+            <h3>Nombre del proyecto</h3>
+            <p>
+              Descripción breve del proyecto familiar.
+            </p>
+          </div>
+        </article>
+
+        -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="anioActual"></span> Grupo Figini</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
